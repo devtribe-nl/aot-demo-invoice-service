@@ -1,0 +1,8 @@
+quarkus:
+  container-image:
+    labels:
+      "org.opencontainers.image.source": https://github.com/devtribe-nl/aot-demo-invoice-service
+    registry: devtribe.internal
+    group: devtribe
+    name: aot-demo-invoice-service
+    tag: 1.0.0

@@ -1,0 +1,9 @@
+mp:
+  messaging:
+    outgoing:
+      invoice-out:
+        connector: smallrye-rabbitmq
+        exchange:
+          name: invoice
+          declare: false
+          type: fanout
